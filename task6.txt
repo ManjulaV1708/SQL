@@ -1,0 +1,45 @@
+NOTE: I have uploaded tenants, units, properties, payments, leases CSV files into drive. you need to use all these files to work on the below requirements, create a database name it as HousingDB,and then import all these files into tables by creating a new table.
+
+
+Write statements to the below questions, and share the statements with me...
+
+
+1. Print total paid amount by property_name and city, and filter the data only for payment status = PAID for the year 2025.
+
+2. Print property_name and total number of units available in each property.
+
+3. Print city and average monthly rent of units available in that city.
+
+4. Print property_name and count of active leases, and consider only leases where end date is NULL.
+
+5. print tenant full_name and total number of payments made by each tenant.
+
+6. Print property_name, payment status, and number of payments for each status at the property level.
+
+7. Print unit_number and total payment amount collected for that unit, and consider only payment status = PAID.
+
+8. Print tenant full_name, total paid amount, and rank tenants based on total paid amount in descending order.
+
+9. Print property_name, unit_number, and number of tenants per lease, and display only units having more than one tenant.
+
+10. Print tenant full_name, total number of leases, and earliest lease start date, and display only tenants having more than one lease.
+
+11. Print city, payment month, and total paid amount, and group the data by city and month for payment status = PAID.
+
+12. Print lease_id, unit_number, property_name, payment date, amount, and status for the latest payment of each lease.
+
+13. Print lease_id, total pending payment count, and total pending amount, and display only leases where pending count is at least 2 and pending amount is greater than 3000.
+
+14. Print property_name, unit_number, and monthly rent for the top 10 highest-rent units that have at least one payment record.
+
+15. Print property_name, tenant full_name, total paid amount, and display only the top-paying tenant for each property.
+
+16. Print tenant full_name, total number of payments, total failed payments, and failure rate, and display only tenants having at least 5 payments.
+
+17. Print city, unit_number, total paid amount, and rank units within each city based on total paid amount in descending order, and display only the top 2 units per city.
+
+18. Print property_name, tenant role (PRIMARY or ROOMMATE), total paid amount, and percentage contribution of each role to the property’s total revenue.
+
+19. Print tenant full_name, number of distinct properties lived in, and rank tenants based on the number of properties lived in, and display only the top 5 tenants.
+
+20. Print property_name, total paid revenue for the property, top tenant paid revenue within that property, and percentage contribution of the top tenant to total property revenue.
